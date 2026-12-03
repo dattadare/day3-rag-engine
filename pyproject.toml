@@ -1,0 +1,23 @@
+[project]
+name = "day3-rag-engine"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "dattadare", email = "uniquex.xix@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "fastapi>=0.165.0",
+    "numpy>=2.5.5",
+    "openai>=3.63.0",
+    "pydantic>=2.14.4",
+    "uvicorn>=0.55.0",
+]
+
+[project.scripts]
+day3-rag-engine = "day3_rag_engine:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
